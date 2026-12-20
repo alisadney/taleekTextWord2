@@ -161,7 +161,7 @@ class FeelingsSentencesScreen extends StatelessWidget {
 
 
 
-class StateFeelings2WordsFromBookScreen extends StatelessWidget {
+class FeelingConfidentLesson2WordsScreen extends StatelessWidget {
   final List<LearningCard> Cards = [
     // ===== القسم القديم: State Verbs & Action Verbs =====
     // (موجود بالفعل في الكود الأصلي)
@@ -249,7 +249,7 @@ class StateFeelings2WordsFromBookScreen extends StatelessWidget {
 // ===== قسم الجمل الجديد - Feelings المتقدمة =====
 // ============================================================
 
-class FeelingsAdvancedSentencesScreen extends StatelessWidget {
+class FeelingConfidentLesson2SentencesScreen extends StatelessWidget {
   final List<ItemCard> sentences = [
     // ===== الفروق المهمة =====
     ItemCard(
@@ -399,7 +399,7 @@ class FeelingsAdvancedSentencesScreen extends StatelessWidget {
 //3
 
 
-class StateFeelings3WordsFromBookScreen extends StatelessWidget {
+class FeelingConfidentLesson3WordsScreen extends StatelessWidget {
   final List<LearningCard> Cards = [
     // ===== القسم القديم: State Verbs & Action Verbs =====
     // (موجود بالفعل في الكود الأصلي)
@@ -464,7 +464,7 @@ class StateFeelings3WordsFromBookScreen extends StatelessWidget {
 // ===== قسم الجمل الجديد - Feelings كاملة =====
 // ============================================================
 
-class FeelingsCompleteSentencesScreen extends StatelessWidget {
+class FeelingConfidentLesson3SentencesScreen extends StatelessWidget {
   final List<ItemCard> sentences = [
     // ===== السؤال عن الشعور =====
     ItemCard(english: "How are you feeling?", arabic: "كيف تشعر؟"),
@@ -549,7 +549,7 @@ class FeelingsCompleteSentencesScreen extends StatelessWidget {
 //4
 
 
-class StatePresentSimpleContinuousWordsFromBookScreen extends StatelessWidget {
+class FeelingConfidentLesson4WordsScreen extends StatelessWidget {
   final List<LearningCard> Cards = [
     // ===== القسم القديم: State Verbs & Action Verbs =====
     // (موجود بالفعل في الكود الأصلي)
@@ -655,7 +655,7 @@ class StatePresentSimpleContinuousWordsFromBookScreen extends StatelessWidget {
 // ===== قسم الجمل الجديد - Present Simple vs Present Continuous =====
 // ============================================================
 
-class PresentSimpleContinuousSentencesScreen extends StatelessWidget {
+class FeelingConfidentLesson4SentencesScreen extends StatelessWidget {
   final List<ItemCard> sentences = [
     // ===== الجمل المهمة في الدرس =====
     ItemCard(
@@ -782,7 +782,7 @@ class PresentSimpleContinuousSentencesScreen extends StatelessWidget {
 
 
 
-class TransportWordsFromBookScreen extends StatelessWidget {
+class FeelingConfidentLesson5WordsScreen extends StatelessWidget {
   final List<LearningCard> Cards = [
     // ===== القسم القديم: State Verbs & Action Verbs =====
     // (موجود بالفعل في الكود الأصلي)
@@ -891,7 +891,7 @@ class TransportWordsFromBookScreen extends StatelessWidget {
 // ===== قسم الجمل الجديد - Transport & Railways =====
 // ============================================================
 
-class TransportSentencesScreen extends StatelessWidget {
+class FeelingConfidentLesson5SentencesScreen extends StatelessWidget {
   final List<ItemCard> sentences = [
     // ===== الأسئلة =====
     ItemCard(english: "How much is the fare?", arabic: "الأجرة كام؟"),
@@ -980,7 +980,7 @@ class TransportSentencesScreen extends StatelessWidget {
 // ===== كلاس الكلمات - Grammar & Time Markers (القواعد وعلامات الوقت) =====
 // ============================================================
 
-class GrammarTimeMarkersWordsFromBookScreen extends StatelessWidget {
+class FeelingConfidentLesson6WordsScreen extends StatelessWidget {
   final List<LearningCard> Cards = [
     // ===== القواعد الأساسية =====
     LearningCard(primaryText: "Present Simple", secondaryText: "الحاضر البسيط"),
@@ -1043,7 +1043,7 @@ class GrammarTimeMarkersWordsFromBookScreen extends StatelessWidget {
 // ===== كلاس الجمل - Grammar & Time Markers (القواعد وعلامات الوقت) =====
 // ============================================================
 
-class GrammarTimeMarkersSentencesFromBookScreen extends StatelessWidget {
+class FeelingConfidentLesson6SentencesScreen extends StatelessWidget {
   final List<ItemCard> sentences = [
     // ===== الفرق بين Now و Right now =====
     ItemCard(english: "⭐ Now vs Right now", arabic: "⭐ Now vs Right now"),
@@ -1175,7 +1175,7 @@ class GrammarTimeMarkersSentencesFromBookScreen extends StatelessWidget {
 
 
 
-class BodyPartsWordsFromBookScreen extends StatelessWidget {
+class FeelingConfidentLesson7WordsScreen extends StatelessWidget {
   final List<LearningCard> Cards = [
     // ===== الوجه =====
     LearningCard(primaryText: "Cheek", secondaryText: "خد"),
@@ -1247,7 +1247,7 @@ class BodyPartsWordsFromBookScreen extends StatelessWidget {
 // ===== كلاس الجمل - Body Parts (أجزاء الجسم) =====
 // ============================================================
 
-class BodyPartsSentencesFromBookScreen extends StatelessWidget {
+class FeelingConfidentLesson7SentencesScreen extends StatelessWidget {
   final List<ItemCard> sentences = [
     // ===== جمل الوجه =====
     ItemCard(english: "His cheeks are red.", arabic: "خدوده حمراء."),
@@ -1334,7 +1334,7 @@ class BodyPartsSentencesFromBookScreen extends StatelessWidget {
 // ===== كلاس الكلمات - Miscellaneous Words (كلمات متنوعة) =====
 // ============================================================
 
-class MiscellaneousWordsFromBookScreen extends StatelessWidget {
+class FeelingConfidentLesson8WordsScreen extends StatelessWidget {
   final List<LearningCard> Cards = [
     // ===== كلمات من الدرس =====
     LearningCard(primaryText: "Birthmark", secondaryText: "وحمة / علامة الولادة"),
@@ -1378,7 +1378,7 @@ class MiscellaneousWordsFromBookScreen extends StatelessWidget {
 // ===== كلاس الجمل - Miscellaneous Words (كلمات متنوعة) =====
 // ============================================================
 
-class MiscellaneousSentencesFromBookScreen extends StatelessWidget {
+class FeelingConfidentLesson8SentencesScreen extends StatelessWidget {
   final List<ItemCard> sentences = [
     // ===== جمل Birthmark =====
     ItemCard(english: "He has a birthmark on his skin.", arabic: "لديه وحمة على جلده."),
@@ -1477,7 +1477,7 @@ class MiscellaneousSentencesFromBookScreen extends StatelessWidget {
 // ===== كلاس الكلمات - Health & Pain (الصحة والألم) =====
 // ============================================================
 
-class HealthPainWordsFromBookScreen extends StatelessWidget {
+class FeelingConfidentLesson9WordsScreen extends StatelessWidget {
   final List<LearningCard> Cards = [
     // ===== السؤال عن الصحة =====
     LearningCard(primaryText: "Are you okay?", secondaryText: "هل أنت بخير؟"),
@@ -1545,7 +1545,7 @@ class HealthPainWordsFromBookScreen extends StatelessWidget {
 // ===== كلاس الجمل - Health & Pain (الصحة والألم) =====
 // ============================================================
 
-class HealthPainSentencesFromBookScreen extends StatelessWidget {
+class FeelingConfidentLesson9SentencesScreen extends StatelessWidget {
   final List<ItemCard> sentences = [
     // ===== السؤال عن الصحة =====
     ItemCard(english: "Are you okay?", arabic: "هل أنت بخير؟"),
